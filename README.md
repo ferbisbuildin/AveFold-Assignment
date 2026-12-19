@@ -1,6 +1,6 @@
 # AveFold Assignment
 
-[Open the live profile](https://avefold-assignment-indol.vercel.app/) · [Run the matching tests](https://avefold-assignment-indol.vercel.app/?test) · [Vardan Agarwal’s portfolio](https://vardanagarwal.dev/)
+[Open the live profile](https://vardanagarwal.vercel.app/) · [Run the matching tests](https://vardanagarwal.vercel.app/?test) · [Vardan Agarwal’s portfolio](https://vardanagarwal.dev/)
 
 I built a personal profile card for AveFold’s Software Engineer application. A recruiter can see my core skills, open my work and contact links, or paste a job description to compare its technical requirements with my profile.
 
@@ -37,7 +37,7 @@ The percentage measures keyword coverage. The matcher ignores unknown terms and 
 
 ## Verification
 
-Open the [test URL](https://avefold-assignment-indol.vercel.app/?test) and open the browser’s developer console. For a local copy, append `?test` to the file URL. The expected final line is `Matching tests: 8 passed, 0 failed`.
+Open the [test URL](https://vardanagarwal.vercel.app/?test) and open the browser’s developer console. For a local copy, append `?test` to the file URL. The expected final line is `Matching tests: 8 passed, 0 failed`.
 
 The tests cover empty and unrelated text, aliases, duplicates, compound framework names, word boundaries, general versus specific terms, and the full AveFold job description.
 
